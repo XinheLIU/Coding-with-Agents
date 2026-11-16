@@ -156,7 +156,7 @@ Anthropic recommends keeping SKILL.md under **500 lines**. If your content excee
 
 ### 3.4 Supporting File Organization
 
-```
+```text
 .claude/skills/my-skill/
 ├── SKILL.md           # Core: routing, workflow, key rules
 ├── reference/         # Detailed knowledge, specs, formulas
@@ -406,7 +406,7 @@ If something is important but only relevant in specific contexts, it belongs in 
 
 Skills use the directory name as the identifier. For related Skills, use prefixes:
 
-```
+```text
 .claude/skills/
 ├── git-commit/SKILL.md
 ├── git-review/SKILL.md

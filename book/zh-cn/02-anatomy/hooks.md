@@ -367,7 +367,7 @@ fi
 
 ### 架构一：纵深防御（安全）
 
-```
+```text
 PreToolUse(Bash) → block-dangerous.sh     # 第一层：防止灾难性命令
 PreToolUse(Write|Edit) → protect-files.sh  # 第二层：保护敏感资源
 PostToolUse(*) → audit-log.sh             # 第三层：记录一切
@@ -377,7 +377,7 @@ PostToolUse(*) → audit-log.sh             # 第三层：记录一切
 
 ### 架构二：质量流水线
 
-```
+```text
 PostToolUse(Write|Edit) → auto-format.sh   # 阶段一a：规范风格
 PostToolUse(Write|Edit) → lint-check.sh     # 阶段一b：捕获局部问题
 Stop → run-tests.sh                         # 阶段二：全局验收门

@@ -163,7 +163,7 @@ AGENTS.md is the entry point, not the encyclopedia. Keep core rules in the root 
 
 You can also use `@` file references in prompts to point the agent at exact sources of truth without bloating AGENTS.md:
 
-```
+```text
 Update user.py according to @docs/api-spec.md
 ```
 
@@ -196,7 +196,7 @@ This matters because agents are action-oriented. If you forbid a common shortcut
 
 Push global rules up, push specifics down. Each folder can have its own CLAUDE.md that layers on top of the root:
 
-```
+```text
 /root
   CLAUDE.md              → global: Git workflow, shared standards
   backend/CLAUDE.md      → Python, FastAPI, backend patterns
@@ -279,7 +279,7 @@ Don't over-engineer day one. Tighten the system where it hurts most:
 
 Agent memory isn't a single file—it's a layered system where each level serves a different audience and scope.
 
-```
+```text
 ┌─────────────────────────────────────────────┐
 │  Layer 1: Organization Policy (IT/DevOps)   │  Broadest scope
 ├─────────────────────────────────────────────┤
@@ -409,7 +409,7 @@ Or just tell the agent: *"Add a rule to CLAUDE.md that we always use `pnpm`."*
 **The data-driven flywheel.** Review agent CI/CD logs for common mistakes → feed patterns back into AGENTS.md → better performance → fewer mistakes. Bugs become rules become better code.
 
 **Use the agent to maintain itself:**
-```
+```text
 "Summarize the key insight from our debugging session and
 propose an addition to CLAUDE.md if it would prevent this
 issue for future sessions."

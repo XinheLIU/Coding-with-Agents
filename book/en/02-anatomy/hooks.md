@@ -367,7 +367,7 @@ A practical pattern: for a `code-reviewer` subagent, check that the transcript c
 
 ### Architecture 1: Defense in Depth (Safety)
 
-```
+```text
 PreToolUse(Bash) → block-dangerous.sh     # Layer 1: Prevent catastrophic commands
 PreToolUse(Write|Edit) → protect-files.sh  # Layer 2: Guard sensitive resources
 PostToolUse(*) → audit-log.sh             # Layer 3: Record everything
@@ -377,7 +377,7 @@ The layers follow a "strength decreasing, coverage increasing" pattern. Layer 1 
 
 ### Architecture 2: Quality Pipeline
 
-```
+```text
 PostToolUse(Write|Edit) → auto-format.sh   # Stage 1a: Normalize style
 PostToolUse(Write|Edit) → lint-check.sh     # Stage 1b: Catch local issues
 Stop → run-tests.sh                         # Stage 2: Global acceptance gate

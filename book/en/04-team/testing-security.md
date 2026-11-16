@@ -171,7 +171,7 @@ Two paradigms for integrating AI into development and operations workflows:
 
 **AI-assisted** — Human is the central orchestrator. You operate systems and tools directly; AI is a feature *inside* those tools. You stay in the primary control loop.
 
-```
+```text
     Human User
          │
          ▼
@@ -187,7 +187,7 @@ Two paradigms for integrating AI into development and operations workflows:
 
 **AI-native** — Human delegates to AI agents; agents orchestrate systems and tools. You move from operator to director of agents.
 
-```
+```text
     Human User
          │
          ▼

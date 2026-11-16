@@ -71,7 +71,7 @@ When these three concerns are mixed — when your `CLAUDE.md` contains behaviora
 
 **The clean separation looks like this:**
 
-```
+```text
 Knowledge layer:
   CLAUDE.md          → universal project context (always loaded)
   SKILL.md           → domain expertise (loaded on demand)
@@ -127,7 +127,7 @@ The practical implication: **do not reach for SubAgents because you want speed. 
 
 Here is the decision tree:
 
-```
+```text
 Is your single agent's quality degrading?
 ├── No → Stay with single agent. Add Skills if tools multiply.
 └── Yes → Why?
@@ -163,7 +163,7 @@ They combine in three canonical patterns:
 
 The SubAgent is a role. The Skill is its training. A `security-auditor` SubAgent preloads the `security-review` Skill and becomes a domain expert that operates independently with its own context, applying the team's security methodology to whatever code it is pointed at.
 
-```
+```text
 SubAgent definition (.claude/agents/security-auditor.md):
   - Role: Security audit specialist
   - skills: [security-review]
@@ -200,7 +200,7 @@ files exceeding 500 lines. Output a structured health report.
 
 Multiple SubAgents execute in sequence, each preloaded with a different Skill. Clear interface contracts define what each stage produces and what the next stage consumes.
 
-```
+```text
 Stage 1: route-scanner (Skill: route-scanning) → outputs routes.json
 Stage 2: doc-writer   (Skill: doc-writing)     → consumes routes.json, outputs docs/
 Stage 3: qa-checker   (Skill: quality-checking) → consumes docs/, outputs qa-report.md
@@ -229,7 +229,7 @@ Every significant action — file edit, tool invocation, SubAgent dispatch — s
 
 The systematic thinker designs all three layers *before* writing the first Skill. In practice:
 
-```
+```text
 For any new capability you add:
 1. What tools does it need? (minimal whitelist)
 2. What should be checked before/after it acts? (Hook)
@@ -257,7 +257,7 @@ A systematic decomposition:
 
 ### Step 2: Design the topology
 
-```
+```text
 CI/CD trigger (Headless)
   → Supervisor Agent
     ├── SubAgent: security-auditor

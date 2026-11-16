@@ -192,7 +192,7 @@ same principle to any external data boundary.
 
 你也可以在提示中使用 `@` 文件引用，将智能体指向确切的权威来源，而不必让 AGENTS.md 臃肿：
 
-```
+```text
 Update user.py according to @docs/api-spec.md
 ```
 
@@ -224,7 +224,7 @@ Update user.py according to @docs/api-spec.md
 
 将全局规则上推，将具体规则下沉。每个文件夹都可以有自己的 CLAUDE.md，叠加在根文件之上：
 
-```
+```text
 /root
   CLAUDE.md              → global: Git workflow, shared standards
   backend/CLAUDE.md      → Python, FastAPI, backend patterns
@@ -349,7 +349,7 @@ AGENTS.md 中的静态文本有其局限——它无法反映昨天刚变更的�
 
 智能体记忆不是单一文件——而是一个分层系统，每一层服务于不同的受众和范围。
 
-```
+```text
 ┌─────────────────────────────────────────────┐
 │  Layer 1: Organization Policy (IT/DevOps)   │  Broadest scope
 ├─────────────────────────────────────────────┤
@@ -479,7 +479,7 @@ paths:
 **数据驱动的飞轮。** 审查智能体 CI/CD 日志中的常见错误 → 将模式反馈到 AGENTS.md → 性能提升 → 错误减少。Bug 变成规则，规则变成更好的代码。
 
 **让智能体维护自身：**
-```
+```text
 "Summarize the key insight from our debugging session and
 propose an addition to CLAUDE.md if it would prevent this
 issue for future sessions."

@@ -19,7 +19,7 @@ Treat both as first-class: content edits follow the writing conventions below; c
 
 ## Repository Layout
 
-```
+```text
 raw/          # Research notes and rough material feeding the book (flat files)
 wiki/         # Distilled cross-cutting concepts between raw/ and book/ (currently empty)
 book/         # The published Honkit/GitBook course (en/ + zh-cn/)
@@ -47,7 +47,7 @@ Config files: `book/book.json` (Honkit), `book/.gitbook.yaml` (GitBook.com).
 
 This is a bilingual Honkit/GitBook course — **Stanford CS146S: The Modern Software Developer**. All published content lives under `book/`. Each language tree mirrors the other:
 
-```
+```text
 book/
   en/          # English source (primary)
   zh-cn/       # Simplified Chinese translation
@@ -91,7 +91,7 @@ The course is written with reusable agent tooling. When a task matches one of th
 
 The book is a **five-level curriculum**. The organizing unit is a *level*, mapped one-to-one to a numbered folder; each level holds *chapters* (one markdown file each) plus a `README.md` that is both the level landing page and the reading-order guide.
 
-```
+```text
 Part → Level (NN-slug/ folder) → Chapter (topic.md)
 ```
 
@@ -162,7 +162,8 @@ The English tree (`en/`) is primary; mirror into `zh-cn/` (use the `zh-translato
 
 ### Images
 - All images in `./assets/` with PascalCase filenames
-- Reference from root: `![Alt](./assets/Filename.png)`; from subdirs: `![Alt](../assets/Filename.png)`
+- Reference the asset from the chapter's own directory as `./assets/Filename.png`, and from a subdirectory as `../assets/Filename.png`
+- Example markup: alt text in brackets, path in parentheses, e.g. `Alt` followed by `(./assets/Filename.png)`
 
 ### Resources / Citations
 - Inline citations: blockquote at the top of the relevant section

@@ -71,7 +71,7 @@
 
 **清晰的分离看起来是这样的：**
 
-```
+```text
 知识层：
   CLAUDE.md          → 通用项目上下文（始终加载）
   SKILL.md           → 领域专业知识（按需加载）
@@ -127,7 +127,7 @@ Anthropic 自己的多智能体研究系统清楚地说明了这一点。该系�
 
 以下是决策树：
 
-```
+```text
 你的单智能体质量在下降吗？
 ├── 否 → 保持单智能体。如果工具增多，添加技能。
 └── 是 → 为什么？
@@ -163,7 +163,7 @@ Anthropic 自己的多智能体研究系统清楚地说明了这一点。该系�
 
 子智能体是角色。技能是其培训。一个 `security-auditor` 子智能体预加载 `security-review` 技能，成为一个独立运行的领域专家，拥有自己的上下文，将团队的安全方法论应用于它所指向的任何代码。
 
-```
+```text
 子智能体定义（.claude/agents/security-auditor.md）：
   - 角色：安全审计专家
   - skills: [security-review]
@@ -200,7 +200,7 @@ files exceeding 500 lines. Output a structured health report.
 
 多个子智能体按顺序执行，每个预加载不同的技能。清晰的接口契约定义每个阶段生成什么以及下一个阶段消费什么。
 
-```
+```text
 阶段 1：route-scanner（技能：route-scanning）→ 输出 routes.json
 阶段 2：doc-writer   （技能：doc-writing）    → 消费 routes.json，输出 docs/
 阶段 3：qa-checker   （技能：quality-checking）→ 消费 docs/，输出 qa-report.md
@@ -229,7 +229,7 @@ Hooks 是治理层，但治理比 Hooks 更广泛。它是一个三层设计：
 
 系统性思维者在编写第一个技能之前设计所有三层。在实践中：
 
-```
+```text
 对于你添加的任何新能力：
 1. 它需要什么工具？（最小白名单）
 2. 它行动前后应该检查什么？（Hook）
@@ -257,7 +257,7 @@ Hooks 是治理层，但治理比 Hooks 更广泛。它是一个三层设计：
 
 ### 第二步：设计拓扑
 
-```
+```text
 CI/CD 触发（无头模式）
   → 监督智能体
     ├── 子智能体：security-auditor

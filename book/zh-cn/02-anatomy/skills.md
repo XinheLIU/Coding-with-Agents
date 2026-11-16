@@ -156,7 +156,7 @@ Anthropic 建议将 SKILL.md 保持在 **500 行**以下。如果内容超过这
 
 ### 3.4 支持文件组织
 
-```
+```text
 .claude/skills/my-skill/
 ├── SKILL.md           # 核心：路由、工作流、关键规则
 ├── reference/         # 详细知识、规格、公式
@@ -406,7 +406,7 @@ hooks:
 
 技能使用目录名称作为标识符。对于相关技能，使用前缀：
 
-```
+```text
 .claude/skills/
 ├── git-commit/SKILL.md
 ├── git-review/SKILL.md

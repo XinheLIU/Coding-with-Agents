@@ -4,7 +4,7 @@ Last updated: 2026-07-27
 
 The middle layer of the content pipeline:
 
-```
+```text
 raw/  →  wiki/  →  book/
 notes    distilled    published
          concepts     chapters

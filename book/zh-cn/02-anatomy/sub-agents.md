@@ -82,7 +82,7 @@ You are a code reviewer focused on...
 
 CLAUDE.md 文件按以下顺序加载，后加载的文件优先：
 
-```
+```text
 全局 ~/.claude/CLAUDE.md
   ↓
 项目根目录 CLAUDE.md
@@ -135,7 +135,7 @@ CLAUDE.md 文件按以下顺序加载，后加载的文件优先：
 
 **示例：Bug 修复流水线**
 
-```
+```text
 bug-locator → bug-analyzer → bug-fixer → bug-verifier
 ```
 

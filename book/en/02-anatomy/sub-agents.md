@@ -84,7 +84,7 @@ You are a code reviewer focused on...
 
 CLAUDE.md files load in this order, with later files taking precedence:
 
-```
+```text
 Global ~/.claude/CLAUDE.md
   ↓
 Project root CLAUDE.md
@@ -137,7 +137,7 @@ Use a pipeline when tasks have strict sequential dependencies — each phase nee
 
 **Example: Bug fix pipeline**
 
-```
+```text
 bug-locator → bug-analyzer → bug-fixer → bug-verifier
 ```
 
